@@ -1,3 +1,5 @@
+
+
 ## SAMCNet
 
 This package started as a toolkit and demonstration of Bayesian model averaging 
@@ -20,8 +22,8 @@ contain the MCMC methods at the API resolution I needed
 In order to use the classification component of the library, in a recent 
 version of Ubuntu you'll need the following:
 ```
-sudo apt-get install cython python-pandas python-numpy python-scipy git clone 
-git://github.com/binarybana/samcnet.git
+sudo apt-get install cython python-pandas python-numpy python-scipy git
+git clone git://github.com/binarybana/samcnet.git
 cd samcnet
 ./waf configure
 ./waf
@@ -68,4 +70,3 @@ This software would not be possible without the following components:
 - [Redis](http://redis.io) for the (optional) distributed job management
 - [waf](http://code.google.com/p/waf/) for the build system
 - rsyslog for remote logging
-
